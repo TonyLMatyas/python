@@ -33,7 +33,8 @@ from pathlib import Path
 # Number of existing snapshots to retain before creating a new one.
 # After the script runs you will have up to MAX_SNAPSHOTS_TO_KEEP + 1
 # snapshots (the retained ones plus the newly created one).
-MAX_SNAPSHOTS_TO_KEEP = 2
+#MAX_SNAPSHOTS_TO_KEEP = 2
+MAX_SNAPSHOTS_TO_KEEP = 1
 
 # Log file location — placed in the user's home directory for easy access.
 LOG_FILE = Path.home() / "vbox_backup.log"
